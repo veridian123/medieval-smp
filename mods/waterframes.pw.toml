@@ -1,0 +1,13 @@
+name = "WATERFrAMES: Multimedia Displays"
+filename = "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eBzFuVTM/versions/6bQRPda5/waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.2.jar"
+hash-format = "sha512"
+hash = "ecb629e3485c14b65a13cecf09b8fae2c67d4d05a18e67f8bd2048863d2258ef3496f448592f59ccf0be52520a5480a3a10270c58879ae7e3b1eccfd39e38616"
+
+[update]
+[update.modrinth]
+mod-id = "eBzFuVTM"
+version = "6bQRPda5"

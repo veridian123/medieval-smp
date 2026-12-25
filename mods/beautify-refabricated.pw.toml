@@ -1,0 +1,13 @@
+name = "Beautify: Refabricated"
+filename = "beautify-3.7.5-fabric+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DhSSvaxs/versions/jvXuxWAz/beautify-3.7.5-fabric%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "6612c9cf89ac628fe4c57366ec7dd6ff3eaddeb320fb8daa3da186667262b46ce428d43e210b4d5c6071ec861e15dbdbb6afe3caffc866ac87b7f5028272f454"
+
+[update]
+[update.modrinth]
+mod-id = "DhSSvaxs"
+version = "jvXuxWAz"

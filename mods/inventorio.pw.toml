@@ -1,0 +1,13 @@
+name = "Inventorio"
+filename = "inventorio-mc1.21.1-fabric-v1.11.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LcafSQPm/versions/ZD9NX8Js/inventorio-mc1.21.1-fabric-v1.11.0.jar"
+hash-format = "sha512"
+hash = "b708b06533f046c6830917d5210e338062e28f473ec61d8715376fd0b44b88e8a64e42e24f68c8ad3f310a3390e0b7324a6436e467858945b5925fdcc4a9dda3"
+
+[update]
+[update.modrinth]
+mod-id = "LcafSQPm"
+version = "ZD9NX8Js"

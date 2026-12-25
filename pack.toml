@@ -1,0 +1,13 @@
+name = "MEDIEVAL SMP"
+author = "Brasas"
+version = "1.1.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ef7c204dcd576ec3ca2b26c97aafd2b451ebaae1290c3e26805f31e0a654140a"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"
