@@ -1,0 +1,13 @@
+name = "Diegesis"
+filename = "diegesis-fabric-1.21.1-1.0.0-beta.37.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pyljrXOa/versions/J9r2BQDT/diegesis-fabric-1.21.1-1.0.0-beta.37.jar"
+hash-format = "sha512"
+hash = "979387c6a1729fab10152ed312539f6f2936ad442d91996fc9dbc5b76166f9689142155201c2832d93817d0b8a08ad7ab274e197c353bb8ccd61477f441f5a60"
+
+[update]
+[update.modrinth]
+mod-id = "pyljrXOa"
+version = "J9r2BQDT"

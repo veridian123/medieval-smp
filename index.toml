@@ -1,8 +1,12 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/carryon-common.json"
+hash = "2760bf0eeb2f438235657fd183000999e2526673fc85f2fee227de19f3577a3a"
+
+[[files]]
 file = "config/medieval-smp-version.txt"
-hash = "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d"
+hash = "64d23f858ef51b0f996e4966d4e27c0371b437e2d2787890b1f7ad22d4ec5663"
 
 [[files]]
 file = "config/simplyswords/loot.toml"
@@ -50,7 +54,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasas-menu-1.0.0.jar"
-hash = "34011e5caa680ce26921a8146839cf9f8111294be2a8abfa1613e1fdf1a82dc5"
+hash = "b7283df55b47a861f546e564e3321e78aaa88bd4a1a777b5c8708d40fd9dc1af"
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
@@ -60,6 +64,21 @@ metafile = true
 [[files]]
 file = "mods/cardinal-components-api.pw.toml"
 hash = "0c345c80310a4bd58c757e43d6060338a85d34eaffcb674a6e9cbf22ecbc9cb8"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "56233a4843ee3c838d3ac5d6add8561b8f0201680bc37380a1308720a52d80cc"
+metafile = true
+
+[[files]]
+file = "mods/cinematic-interactions.pw.toml"
+hash = "124a1ca8229f510ced5023a18aee406a33caa8d19c998e154055b75b8ff15385"
+metafile = true
+
+[[files]]
+file = "mods/clientsort.pw.toml"
+hash = "b35d3323c127d0f5e65084462821bd52e49d976a2a67447fa84f205b744959e2"
 metafile = true
 
 [[files]]
@@ -75,6 +94,11 @@ metafile = true
 [[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "aa2c192c435e084d54b48ed426e7ebae469d162b636f7dccbd0e68ba8f79764e"
+metafile = true
+
+[[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "80356d8fb8e4007930b16294a5af0c6a9ac43fa1178b342739738e4a208aa7f0"
 metafile = true
 
 [[files]]
@@ -158,6 +182,11 @@ hash = "238b3ceb4214a682480ce00eefae5d34efa299ff6ff667e4b2f2ed503c6e76ee"
 metafile = true
 
 [[files]]
+file = "mods/fragmentum.pw.toml"
+hash = "0b97cff4ce8553c1faac88cf7d4cd6bc4cfd37ff35a851da2a8ee06b3cd21897"
+metafile = true
+
+[[files]]
 file = "mods/friends-and-foes.pw.toml"
 hash = "16bfa0674f83346ce1614e1b4bdbbcaae23bcd04d5c381517178d11263fe79cf"
 metafile = true
@@ -170,6 +199,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "2600fb5f2efa6dffd1bcc04eea4c2646c101da4320da0c88d5616d5c2f41a439"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "7d6a8171d339585b415d2bbc364c977040f0ae32cfc2e83da997e91585e89553"
 metafile = true
 
 [[files]]
@@ -215,6 +249,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "6507abf4b8a62f88641ff236e708e940268844f3c717e4c799c4848077b2f0bf"
+metafile = true
+
+[[files]]
+file = "mods/loot-journal.pw.toml"
+hash = "fdc7fd00d7e66de3950de4a3e79125da2fbbf8d4e62efcc2fd0d5d1f8bc4ec7d"
 metafile = true
 
 [[files]]
@@ -393,6 +432,11 @@ hash = "9bdd041fb29ab003ef5bb1f0ba53516847e32e3010a3fce247f743fc98e08a6b"
 metafile = true
 
 [[files]]
+file = "mods/spatial-gui.pw.toml"
+hash = "d064a9e79d72b953c5c790b53c0a3cc635275c8f03512900af257c3868752bc3"
+metafile = true
+
+[[files]]
 file = "mods/storagedrawers.pw.toml"
 hash = "c7472ae71ab0b72df30939071422b0df04428e1e187a080f1e5f1df0cb1f2465"
 metafile = true
@@ -430,6 +474,11 @@ metafile = true
 [[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "437f142da53062e81dd84c796594e075d0993e88bd31e5b63232acd42bc4f39f"
+metafile = true
+
+[[files]]
+file = "mods/trinkets.pw.toml"
+hash = "860812150cb54f0d9ee1bce7b72798b6cc5f752bb05709f0c60231d054ec281d"
 metafile = true
 
 [[files]]
