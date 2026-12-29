@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/medieval-smp-version.txt"
-hash = "cc52f678848b814373757b460383bf61960e4943c203735adde0a350b3e50989"
+hash = "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d"
 
 [[files]]
 file = "config/simplyswords/loot.toml"
@@ -50,7 +50,7 @@ metafile = true
 
 [[files]]
 file = "mods/brasas-menu-1.0.0.jar"
-hash = "9c66671f9bffb3dfd2188c91199f457bd2147df11f7af2b2464b0d6562c17caa"
+hash = "34011e5caa680ce26921a8146839cf9f8111294be2a8abfa1613e1fdf1a82dc5"
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
@@ -194,7 +194,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "156dc9e88e01be17457560d7d0395b207292c13e7454b34886ebed498a32d60a"
+hash = "6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900"
 metafile = true
 
 [[files]]

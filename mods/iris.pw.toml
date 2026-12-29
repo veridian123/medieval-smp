@@ -11,8 +11,3 @@ hash = "a7fbb629793c52f0be8b049f787cb598879239b1ad8e1de62e103c8b9efff140e3232b93
 [update.modrinth]
 mod-id = "YL57xq9U"
 version = "bAo1Qhte"
-
-[option]
-optional = true
-default = false
-description = "Iris: shaders. Solo para PCs con buena placa de video."
